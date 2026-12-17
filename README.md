@@ -1,4 +1,4 @@
-# Octopus
+<h1><img src="icon.png" alt="Octopus app icon" width="64" height="64" align="absmiddle"> Octopus</h1>
 
 **Run a team of coding agents on your Mac, one task per tab, from issue to merged pull request.**
 
