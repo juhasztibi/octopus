@@ -3,6 +3,30 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.5</title>
+            <pubDate>Fri, 18 Dec 2026 19:08:28 +0000</pubDate>
+            <sparkle:version>0.3.5</sparkle:version>
+            <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+Claude Code agents can now run in a chat view, next to the terminal. Switch each agent between Terminal and Chat in the task header.
+
+- Settings, Agents tab: "New agents open in" sets the view for new agents.
+- The chat shows the whole conversation, with cards for permissions and questions, and edits as red and green lines. "Show earlier messages" loads older parts.
+- Pull requests: "Ready for review" and "Squash merge" are one click, on the task's pull request bar and on each Overview card.
+- New task: "Just do it" starts a small prompt task at once, with no review and no plan, when it needs one repository.
+- Claude accounts: each organisation and task shows the account it runs on, and a login signed in for another organisation gets a warning.
+- After an update, running agents keep working instead of being refused.
+- Archiving a task with handled autofix comments works again. A failed archive can be deleted instead.
+- A review task no longer warns that the pull request's own commits are not pushed.
+- Custom command is no longer kept as the default program for new tasks.
+- Task categories no longer empty when another copy of the app runs on another daemon home.
+
+Your tasks and settings stay as they are.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.5/Octopus-0.3.5.zip" sparkle:edSignature="I18YFxSZEeH9oMiPKj35xcYXLzFGqlMPWRdlgrUbS9cKKeY1Cv9hmb3tXRLZekX2KUnsMWgTyj4FuTlJFORaDQ==" length="23628710" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.4</title>
             <pubDate>Fri, 18 Dec 2026 08:16:00 +0000</pubDate>
             <sparkle:version>0.3.4</sparkle:version>
