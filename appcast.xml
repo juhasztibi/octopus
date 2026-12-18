@@ -3,6 +3,17 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.7</title>
+            <pubDate>Fri, 18 Dec 2026 20:16:39 +0000</pubDate>
+            <sparkle:version>0.3.7</sparkle:version>
+            <sparkle:shortVersionString>0.3.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+Octopus 0.3.7
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.7/Octopus-0.3.7.zip" sparkle:edSignature="zGVospGyfqG4KLf307rTIOdkPbOaFojZp/Tms2oTLJa0t+fA3WxKtArt+5gwG4NAUCxb8HD8l4gyURcfgXwdDw==" length="23807522" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.6</title>
             <pubDate>Fri, 18 Dec 2026 19:44:42 +0000</pubDate>
             <sparkle:version>0.3.6</sparkle:version>
