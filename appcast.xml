@@ -3,6 +3,24 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.6</title>
+            <pubDate>Fri, 18 Dec 2026 19:44:42 +0000</pubDate>
+            <sparkle:version>0.3.6</sparkle:version>
+            <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+Tasks can now have sub-tasks. Work that ships on its own becomes a child task with its own plan, under the task it came from.
+
+- Add a sub-task with + on a top-level task, or the lead makes one when new work has its own goal.
+- A sub-task starts from its parent's brief, runs on the same Claude account, and plans before any agent changes code.
+- The sidebar shows sub-tasks under their parent, with a count and a dot when one needs you. The parent's Plan page lists them.
+- The parent hears when a sub-task's plan is approved and when it closes, and cannot close while a sub-task is open.
+
+Your tasks and settings stay as they are.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.6/Octopus-0.3.6.zip" sparkle:edSignature="hK/M6Xkj8h9xj7GmMa6fbFvqXohjdN6Tfgh9GUCCQ4scCZD5PJWAnxekoeNn219nlSxqmhkhklO64kKTwx8SAg==" length="23873051" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.5</title>
             <pubDate>Fri, 18 Dec 2026 19:08:28 +0000</pubDate>
             <sparkle:version>0.3.5</sparkle:version>
