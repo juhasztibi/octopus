@@ -3,6 +3,19 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.12</title>
+            <pubDate>Sat, 19 Dec 2026 17:54:07 +0000</pubDate>
+            <sparkle:version>0.3.12</sparkle:version>
+            <sparkle:shortVersionString>0.3.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- Each agent tab shows a pull request icon for every pull request it holds, coloured by state: open, draft, merged, closed, or blocked.
+- Under the pull request row, chips show the app's review, GitHub's checks and what blocks the merge. Click Review to see the findings.
+- Review again: when the review agent stops picking up open findings, ask for a new review of the agent's latest commit. It gets the findings still open and does not count as one of the 3 rounds.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.12/Octopus-0.3.12.zip" sparkle:edSignature="UBXadCAkaJRRvgbiPcEMAJdbFNKNAaTCg32e5YncebYCwcpgb+RYQ8fj2VMIJ61+pEJE+5vf/OA0EzPcDjIkBA==" length="23906061" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.11</title>
             <pubDate>Sat, 19 Dec 2026 16:56:58 +0000</pubDate>
             <sparkle:version>0.3.11</sparkle:version>
