@@ -3,6 +3,18 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.11</title>
+            <pubDate>Sat, 19 Dec 2026 16:56:58 +0000</pubDate>
+            <sparkle:version>0.3.11</sparkle:version>
+            <sparkle:shortVersionString>0.3.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- The window starts with the keyboard on the task list, not the search field.
+- The findings bar follows the chosen pull request chip.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.11/Octopus-0.3.11.zip" sparkle:edSignature="fW/HuX4WkLHNfp90jc6hA2ds16Md/y2hreDLuh9/kIqpROz8F5fMFrF73GSTphldpUwelCcO2EQ0HzNxRYQJCg==" length="23838183" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.10</title>
             <pubDate>Sat, 19 Dec 2026 15:53:29 +0000</pubDate>
             <sparkle:version>0.3.10</sparkle:version>
