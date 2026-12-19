@@ -3,6 +3,17 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.15</title>
+            <pubDate>Sat, 19 Dec 2026 19:28:27 +0000</pubDate>
+            <sparkle:version>0.3.15</sparkle:version>
+            <sparkle:shortVersionString>0.3.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- An agent that works without a branch of its own shows its pull request card again. Pick between its pull requests at the start of the row.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.15/Octopus-0.3.15.zip" sparkle:edSignature="j7hELVTxmjA5rO+85uYEj3JaK9UUNpAO4vcGR1dTa4UMRT+R4hekbtpFmvm9X36AUFFQBE6UYN+GmX53aILMBA==" length="23917475" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.14</title>
             <pubDate>Sat, 19 Dec 2026 19:06:36 +0000</pubDate>
             <sparkle:version>0.3.14</sparkle:version>
