@@ -3,6 +3,18 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.17</title>
+            <pubDate>Sat, 19 Dec 2026 22:49:15 +0000</pubDate>
+            <sparkle:version>0.3.17</sparkle:version>
+            <sparkle:shortVersionString>0.3.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- An agent's first prompt shows as a Task brief card: the brief, a link to the pull request or issue, and the task as you gave it.
+- Task settings have a Review agent row: pick the review agent's model and effort for one task.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.17/Octopus-0.3.17.zip" sparkle:edSignature="uIfmtEIBt2oTG7aI9dzdKkSWIg1TJmzbNVt981SvmDQ4tZQZX3WVxhtpA8ejAMx02xgvCYUATfU8n7/sIqHdBw==" length="24094017" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.16</title>
             <pubDate>Sat, 19 Dec 2026 21:34:49 +0000</pubDate>
             <sparkle:version>0.3.16</sparkle:version>
