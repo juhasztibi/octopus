@@ -3,6 +3,19 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.16</title>
+            <pubDate>Sat, 19 Dec 2026 21:34:49 +0000</pubDate>
+            <sparkle:version>0.3.16</sparkle:version>
+            <sparkle:shortVersionString>0.3.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- Messages from the daemon and from hooks show as short cards in the chat.
+- Change the chat text size from the View menu.
+- VoiceOver can jump between chat messages and announces when a turn ends.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.16/Octopus-0.3.16.zip" sparkle:edSignature="6qvigh4K1HYK9hI8SnnusOA+cOiKWfRw0GhUvpz19auMBghNjif2CcDVZI69ka/EZieF0zn2OpF1kIzFcpWoDQ==" length="24058496" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.15</title>
             <pubDate>Sat, 19 Dec 2026 19:28:27 +0000</pubDate>
             <sparkle:version>0.3.15</sparkle:version>
