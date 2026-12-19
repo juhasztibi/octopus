@@ -3,6 +3,17 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.18</title>
+            <pubDate>Sat, 19 Dec 2026 23:03:12 +0000</pubDate>
+            <sparkle:version>0.3.18</sparkle:version>
+            <sparkle:shortVersionString>0.3.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- Action queue: a task card with more than 3 items folds to its most urgent one. Click its header to show or hide the rest.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.18/Octopus-0.3.18.zip" sparkle:edSignature="uDSQnG8i5x9jdVUgJQ3aXw637cvGny9jmD/0MNRI0BvY9TGTdV0hbxhWMUMx3DBxmU0MxtoOi/sLPxIBK3wFDg==" length="24108874" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.17</title>
             <pubDate>Sat, 19 Dec 2026 22:49:15 +0000</pubDate>
             <sparkle:version>0.3.17</sparkle:version>
