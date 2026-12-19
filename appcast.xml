@@ -3,6 +3,19 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.3.13</title>
+            <pubDate>Sat, 19 Dec 2026 18:48:20 +0000</pubDate>
+            <sparkle:version>0.3.13</sparkle:version>
+            <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- The pull request card is now one row and one line of chips. With several pull requests, pick one at the start of the row.
+- The merge state, such as blocked or approved, shows as a Merge chip next to Checks.
+- A side branch's review shows in the Review chip of its own pull request, with Push anyway when it needs you.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.3.13/Octopus-0.3.13.zip" sparkle:edSignature="0YRC68f/4LROUmsNL+0vKMMpqEDNyf9DS0CwUuBdKSoik/JnzPXzEH/X9ezsQdcamUmatAIiH+gRZ8FFKwcYBg==" length="23916366" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.12</title>
             <pubDate>Sat, 19 Dec 2026 17:54:07 +0000</pubDate>
             <sparkle:version>0.3.12</sparkle:version>
