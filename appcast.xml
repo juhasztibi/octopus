@@ -3,6 +3,22 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.4.0</title>
+            <pubDate>Sun, 20 Dec 2026 09:47:56 +0000</pubDate>
+            <sparkle:version>0.4.0</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- Ship it: one confirm marks a pull request ready and squash merges it once checks pass, the proof holds and nothing is requested. A "Ships when green" chip shows it, and you can cancel.
+- Changes tab: click a diff line to comment on it, then send all comments to the agent as one message (Command-Return).
+- Repository setup in Settings: a setup command for new worktrees, files to copy from a source folder, and a run command. A Run button starts the app in a terminal tab, and each task gets its own ports (`AD_PORT_BASE`).
+- Finished tasks archive by themselves a day after everything merged, when no work is at risk. Change or turn it off in Settings, General.
+- A task file that cannot be read no longer stops Octopus: it moves to a quarantine folder and you get a notification.
+- Claude accounts: Sign in opens Terminal with the login command.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.4.0/Octopus-0.4.0.zip" sparkle:edSignature="+cxvH6d22irofuld92xBG0ZqwWUyV7F2qcABFcgRabRQmsr20ttglmXPPyEtHGk8ljkq9mRnCLSNlx16CWVxBQ==" length="24540962" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.3.18</title>
             <pubDate>Sat, 19 Dec 2026 23:03:12 +0000</pubDate>
             <sparkle:version>0.3.18</sparkle:version>
