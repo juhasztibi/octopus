@@ -3,6 +3,18 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.4.2</title>
+            <pubDate>Sun, 20 Dec 2026 12:30:47 +0000</pubDate>
+            <sparkle:version>0.4.2</sparkle:version>
+            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- Drop images on the chat and on the terminal.
+- Dropping something on the terminal never runs a command by itself.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.4.2/Octopus-0.4.2.zip" sparkle:edSignature="OqV8MQmbKNKHpcNF1OscPuZR2Na8qiMoSd2zGBoSU7ezF+3ONYS1wlF2173Gfu7U0XvpRB1hxs2hWkrtNmgYDA==" length="24721143" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.4.1</title>
             <pubDate>Sun, 20 Dec 2026 10:55:20 +0000</pubDate>
             <sparkle:version>0.4.1</sparkle:version>
