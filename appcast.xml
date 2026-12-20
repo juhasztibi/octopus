@@ -3,6 +3,20 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.4.3</title>
+            <pubDate>Sun, 20 Dec 2026 14:03:23 +0000</pubDate>
+            <sparkle:version>0.4.3</sparkle:version>
+            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- Revert files to any message in the chat, with undo.
+- Cmd-K finds actions too: new task, run, ship, approve.
+- Ship it and Squash merge warn about open "Done when" items.
+- Copy diagnostics: zip the logs, versions and task list for a bug report.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.4.3/Octopus-0.4.3.zip" sparkle:edSignature="/Wq45+jGByVQsTbM4D31wKpz1au220x0gVpwkTHXp6hwN/Hge2xa0FMNBUeDQAZE9xwCb+++zvaGMi0veuAKAg==" length="25152499" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.4.2</title>
             <pubDate>Sun, 20 Dec 2026 12:30:47 +0000</pubDate>
             <sparkle:version>0.4.2</sparkle:version>
