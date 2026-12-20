@@ -3,6 +3,20 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.4.1</title>
+            <pubDate>Sun, 20 Dec 2026 10:55:20 +0000</pubDate>
+            <sparkle:version>0.4.1</sparkle:version>
+            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- Speak a message: a mic button in the chat box turns what you say into message text.
+- Paste or drop images into a Claude agent's chat.
+- History: a "What shipped" report on closed tasks.
+- Chat keeps the newest message in view as the message box grows.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.4.1/Octopus-0.4.1.zip" sparkle:edSignature="BV9tylo5wJUwQ4M/Nuozlnf/hpxdW0yImgDzzvJQdFqBoFjdWhOAahvRUuhNnEwLJJ5hszAiWvb6QfgmwWkWAQ==" length="24692563" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.4.0</title>
             <pubDate>Sun, 20 Dec 2026 09:47:56 +0000</pubDate>
             <sparkle:version>0.4.0</sparkle:version>
