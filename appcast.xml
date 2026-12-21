@@ -3,6 +3,21 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 0.4.4</title>
+            <pubDate>Mon, 21 Dec 2026 15:50:36 +0000</pubDate>
+            <sparkle:version>0.4.4</sparkle:version>
+            <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Chat:** Show more opens a card's whole message.
+- **Claude:** a new account's agent skips the first-run questions.
+- **Settings:** choose a default permission mode for new agents.
+- **GitHub** now sits behind a work source and a code host.
+- **Sidebar:** places, History as its own page, and every task command in the menu bar.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v0.4.4/Octopus-0.4.4.zip" sparkle:edSignature="Kz9Tu9tRvUZeOU7D7GS1Y8XcMSyliYFdwoHx1Fx1mW3PMCqP4KbMfjmF38DUUxPwKEnJb5Q0jKphXMNTiHY9AA==" length="25205350" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.4.3</title>
             <pubDate>Sun, 20 Dec 2026 14:03:23 +0000</pubDate>
             <sparkle:version>0.4.3</sparkle:version>
