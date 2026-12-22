@@ -3,6 +3,23 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.0</title>
+            <pubDate>Tue, 22 Dec 2026 14:06:05 +0000</pubDate>
+            <sparkle:version>1.0.0</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Redesign:** Home, the sidebar, the task panel, chat, plans, reviews, Changes, Settings and the menu bar follow one new design.
+- **Home:** Needs you as flat rows with one button, Pick up next for assignments and review requests, and this week's merges.
+- **Tasks:** one tab bar with Agents, Plan, Changes and Workspace, a position bar with the next action, and a side panel with the task's facts.
+- **Chat:** drop any file on it, a message box with the agent's facts, and Stop turn next to Send.
+- **Pull requests** live on the Changes page and the position bar. The GitHub page shows each item's checks, reviews and branch.
+- **Search or run** opens a floating palette.
+- **Octopus.app** carries its own gh.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.0/Octopus-1.0.0.zip" sparkle:edSignature="KYsUsSW91EcILlPPkws3WFjd0goHk/HH7fgsWlEMAXZKfNBLYmwX0KWfWEPhSigUPoWUQDMoeBuvcXc8P8RfBg==" length="39646791" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.4.4</title>
             <pubDate>Mon, 21 Dec 2026 15:50:36 +0000</pubDate>
             <sparkle:version>0.4.4</sparkle:version>
