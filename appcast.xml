@@ -3,6 +3,17 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.4</title>
+            <pubDate>Wed, 23 Dec 2026 15:23:07 +0000</pubDate>
+            <sparkle:version>1.0.4</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Faster with many agents:** each agent event does less work. History lists load only when you open them.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.4/Octopus-1.0.4.zip" sparkle:edSignature="tcQYrBJ9TkXAVn40v2wrzLGOQpK4jLPDbD8HrRHkaWB2VuIBmzuIWIto2QmR/Wrj1D2YXamERzgb1jPHBvQWAA==" length="39851127" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.3</title>
             <pubDate>Wed, 23 Dec 2026 15:02:46 +0000</pubDate>
             <sparkle:version>1.0.3</sparkle:version>
