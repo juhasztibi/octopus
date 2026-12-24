@@ -3,6 +3,21 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.6</title>
+            <pubDate>Thu, 24 Dec 2026 20:39:44 +0000</pubDate>
+            <sparkle:version>1.0.6</sparkle:version>
+            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Your draft survives a wake:** text you typed but did not send is kept when a message wakes the agent.
+- **Stop holds:** stopping a new task's agent while its files are copied now really stops it.
+- **Plan checks:** `plan ready` refuses steps that can never finish, and says what to fix.
+- **Easier to read chat:** tool rows are smaller and grey, and agent text has taller lines and a shorter line length.
+- **Fewer wrong states:** many small fixes where the app or the daemon could show the wrong thing after certain orders of events.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.6/Octopus-1.0.6.zip" sparkle:edSignature="ronIO2il/pNTkqMlLMRWhF4j8oOgS9nv1ruG1h3TJ318xPUkOgzSxeXGcfjrFNiDcOUWqK5q6ah7DTkcfxniBA==" length="40142544" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.5</title>
             <pubDate>Wed, 23 Dec 2026 20:56:30 +0000</pubDate>
             <sparkle:version>1.0.5</sparkle:version>
