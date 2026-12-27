@@ -3,6 +3,23 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.8</title>
+            <pubDate>Sun, 27 Dec 2026 23:30:34 +0000</pubDate>
+            <sparkle:version>1.0.8</sparkle:version>
+            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **More agents:** run GitHub Copilot CLI, Qwen Code, OpenCode, Grok Build and Crush on a task.
+- **Agent and model in one menu:** New task picks the agent and its model together, with the effort beside it.
+- **Models for more agents:** pick the model and effort of Codex, Copilot, Qwen Code and OpenCode agents too.
+- **Clone when used:** in a task with a lead, a repository is cloned only when its agent starts or the lead reads its code.
+- **Terminal fix:** an agent's terminal no longer freezes when its program exits with output still unread.
+- **Window fix:** opening a parked agent no longer makes the window taller than the screen.
+- **Gemini CLI removed:** if you installed its hooks, remove them with `gemini extensions uninstall agent-deck`.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.8/Octopus-1.0.8.zip" sparkle:edSignature="rsW35jPZdJRccmzLXBZ4TqN3DYb1fadx2+5WgPrx+01qDVR+gVs9MlqkKCZBPGEukL60B+yJ2dcFuo38OK/9CQ==" length="41820056" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.7</title>
             <pubDate>Sun, 27 Dec 2026 18:33:34 +0000</pubDate>
             <sparkle:version>1.0.7</sparkle:version>
