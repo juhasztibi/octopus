@@ -3,6 +3,23 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.7</title>
+            <pubDate>Sun, 27 Dec 2026 18:33:34 +0000</pubDate>
+            <sparkle:version>1.0.7</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Plan steps:** agents finish the plan's steps one by one. See where each step stands, and finish, skip or start it.
+- **Plan as a picture:** the Plan tab draws the steps and how they connect.
+- **Wait for steps:** an agent starts when its first step can. This is now on by default.
+- **Start hold:** one clear answer to what keeps an agent from starting.
+- **Quick answers:** ask the team about the task without disturbing an agent.
+- **Notifications:** a click opens the part of the task it is about.
+- **Health:** the app keeps an event file, and `agentdeck health` sums it up.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.7/Octopus-1.0.7.zip" sparkle:edSignature="GiIXkKVUs05o56bNmQ9A+bx4k7jrbbDG7JZCuz3WkeX/gn4Gy+xt2lQEq0rj7GxEno9KVLqDPIzqYwFx/+0XAg==" length="41466836" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.6</title>
             <pubDate>Thu, 24 Dec 2026 20:39:44 +0000</pubDate>
             <sparkle:version>1.0.6</sparkle:version>
