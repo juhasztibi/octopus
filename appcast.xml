@@ -3,6 +3,23 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.12</title>
+            <pubDate>Mon, 28 Dec 2026 22:30:42 +0000</pubDate>
+            <sparkle:version>1.0.12</sparkle:version>
+            <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Sandboxed reviews:** new reviews on Claude Code and Codex run in a sandbox. They read the code and write their one pending review, with no access to your home folder. If the sandbox cannot start, the review stops and says why. This needs Claude Code 2.1.355 or Codex 0.180.0; turn it off with "Sandbox review agents" in Settings.
+- **Install agents from the app:** the new Agents page in Settings lists every public ACP agent. Install, sign in, update and remove without a terminal.
+- **One-click Review** picks a program that can review when your default cannot.
+- **Git no longer hangs:** a clone, fetch, pull or push that gets no answer from the server now stops.
+- **Codex and Crush get their messages:** a resumed Codex gets the message that woke it, and Crush gets its goal.
+- **Questions to a stopped agent** no longer hold up the agent that asked.
+- **Chat keeps up:** it follows an agent that started again, and your drafts stay when you open another page.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.12/Octopus-1.0.12.zip" sparkle:edSignature="LHvq6zQnhIsFrQjxXYTvOZA4RmrClmj6U9HyoFugdc9ndoPW79+AozqW4vJI7lWyh3gvz009pP4xWBVt5PbWBg==" length="44969194" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.11</title>
             <pubDate>Mon, 28 Dec 2026 16:53:18 +0000</pubDate>
             <sparkle:version>1.0.11</sparkle:version>
