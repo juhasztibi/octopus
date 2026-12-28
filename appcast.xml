@@ -3,6 +3,25 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.10</title>
+            <pubDate>Mon, 28 Dec 2026 11:08:32 +0000</pubDate>
+            <sparkle:version>1.0.10</sparkle:version>
+            <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Add your own agents:** in Settings, Agents, add any program that speaks the Agent Client Protocol, such as Antigravity, Kimi Code or Mistral Vibe. Octopus finds the known ones on your Mac and checks that they work.
+- **Always the newest code:** the lead and new agents start from the newest default branch, not the one from the day the task began.
+- **Change an agent before it starts:** pick another program, model or effort while the plan waits for you.
+- **Branch names:** new branches start with `octopus/`. Change or remove the prefix in Settings, Agents, Branches.
+- **Start a new conversation:** when a crashed agent cannot go on, start it over and keep its worktree and commits.
+- **Changes in a narrow window:** findings fold into a button, so the diff gets the space.
+- **Finish:** open "Done when" items show as a checklist.
+- **Calmer spacing:** gaps across the app now follow one scale.
+- **Safer Codex pushes:** in a task that needs a proof, git now refuses a push by a Codex agent until its commit is proven.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.10/Octopus-1.0.10.zip" sparkle:edSignature="sKC7QDvKcHQ5gxZA9AO0EvmPLUQMy4r25FX+FlALqlEZWJmOiYudPLAl7JJlS7jV1mk2Okoi8sTTrvBpQ8uJDw==" length="43293218" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.8</title>
             <pubDate>Sun, 27 Dec 2026 23:30:34 +0000</pubDate>
             <sparkle:version>1.0.8</sparkle:version>
