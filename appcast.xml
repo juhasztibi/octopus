@@ -3,6 +3,22 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.11</title>
+            <pubDate>Mon, 28 Dec 2026 16:53:18 +0000</pubDate>
+            <sparkle:version>1.0.11</sparkle:version>
+            <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Safer reviews:** Octopus now checks each step of every agent that reviews a pull request. It may read, and write its one pending review; a merge, comment, edit or push is refused. A custom command can no longer take a review task.
+- **A pull request's own programs stay off:** hooks, tool servers and plugins that a pull request brings no longer run unasked in a review, or in a task on a fork.
+- **Codex follows the plan:** a Codex agent cannot change code before its plan is approved.
+- **Codex push fixes:** agents in a folder you gave as it is can push again, and test suites that push between temporary repositories work in Codex's sandbox.
+- **Copilot login fix:** Copilot no longer shows as logged out after its config format changed.
+- **Lifetime license:** pay once and use Octopus for life. The app no longer mentions a trial or a subscription.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.11/Octopus-1.0.11.zip" sparkle:edSignature="GKSttqYuHhV+Oo96MuZmk8+8HxEdIvgW2ZRZTD7g8eqwIHlCgq3vnFpkfSidho6d/TRn+Ixmb1AUj+xP67LhBw==" length="43811705" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.10</title>
             <pubDate>Mon, 28 Dec 2026 11:08:32 +0000</pubDate>
             <sparkle:version>1.0.10</sparkle:version>
