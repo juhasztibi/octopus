@@ -3,6 +3,21 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.15</title>
+            <pubDate>Wed, 30 Dec 2026 23:28:48 +0000</pubDate>
+            <sparkle:version>1.0.15</sparkle:version>
+            <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Sign in from Octopus:** Claude Code, Codex, Copilot, Qwen Code, OpenCode, Grok and Crush now have "Sign in" in Settings, Agents, and on the logins in the sidebar. No more copying a command into Terminal.
+- **Default agents:** choose the program, model and effort new agents start with, in Settings, Agent behaviour. A repository can have its own default in Settings, Checks and review.
+- **More logins for each account:** an account can have its own Qwen Code, OpenCode and Antigravity login. Add it in Settings, Account. Once an account has one, that program there never falls back to this Mac's login. Not yet tried with real accounts.
+- **OpenCode on an account's own login** leaves out the repository's `opencode.json` and `.opencode`. `AGENTS.md` and `CLAUDE.md` still count.
+- **Sandbox for agents that write code:** a new switch for each repository in Settings, Checks and review, off by default. Claude Code and Codex agents of new tasks then reach only the internet hosts and tool folders you opened.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.15/Octopus-1.0.15.zip" sparkle:edSignature="omqWT+f3iOuuzz+qRCpUpi5waOG8ibLPFMQ0G1L7nHl7rXvzJbOFj+gS34Vp+VoJBwF1t9EqnDVgCgRN9wNHAw==" length="48038996" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.14</title>
             <pubDate>Wed, 30 Dec 2026 08:12:36 +0000</pubDate>
             <sparkle:version>1.0.14</sparkle:version>
