@@ -3,6 +3,23 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.16</title>
+            <pubDate>Fri, 01 Jan 2027 16:50:34 +0000</pubDate>
+            <sparkle:version>1.0.16</sparkle:version>
+            <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **Chat for six more agents:** Codex, Copilot CLI, Qwen Code, Grok, OpenCode and Crush now have the Terminal | Chat switch that Claude Code has, and the conversation goes on when you switch. The terminal stays the default. Change it in Settings, Agent behaviour, "Other agents open in". If a program is too old for the chat, the switch says so.
+- **Codex in the chat** needs the `codex-acp` bridge. Install it in Settings, Agents.
+- **Copilot CLI in the chat** has not been tried with a real Copilot account yet.
+- **More agents can lead:** Antigravity, Goose, Kimi, your own ACP agents, and Copilot CLI in the chat can now lead a team.
+- **A plan first with any agent that reports its turns:** in a task of one repository, New task adds a lead when the agent you pick cannot plan by itself. The agent starts once you approve the plan.
+- **Crush and Grok:** choose the model and effort. Crush also picks up its conversation after a stop or a restart.
+- **Fixed:** Codex agents with a permission choice and an added folder start again after a stop, and Codex no longer keeps full access after you take it back. Idle OpenCode agents no longer count as busy. A new OpenCode agent sends its first prompt only to the model you chose.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.16/Octopus-1.0.16.zip" sparkle:edSignature="Jep4lR/tum/zZsyygjjIcL4MQTYC55yd6swDu33z67UitAfiQIxyfDlaAwICArwJ86U7LbF6qux2IQ+9iyrEBw==" length="48593194" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.15</title>
             <pubDate>Wed, 30 Dec 2026 23:28:48 +0000</pubDate>
             <sparkle:version>1.0.15</sparkle:version>
