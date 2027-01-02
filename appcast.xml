@@ -3,6 +3,24 @@
     <channel>
         <title>Octopus</title>
         <item>
+            <title>Version 1.0.17</title>
+            <pubDate>Sat, 02 Jan 2027 08:47:42 +0000</pubDate>
+            <sparkle:version>1.0.17</sparkle:version>
+            <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- **More agents can review pull requests:** Antigravity, Goose, Kimi and your own ACP agents can now review. They run in Octopus's sandbox with a sign-in of their own: Settings, Agents, "Reviews…".
+- **Crush, Grok and Qwen Code** can review in the sandbox too, once you sign them in under "Reviews…". Without that, they review as before.
+- **Internet stays open** in these reviews, but the sandbox closes your home folder and the rest of the disk. For a stranger's pull request, pick Claude Code or Codex.
+- **Agents come back after a crash:** if the daemon crashes or is killed, the next one brings back the agents that ran, with their conversation. After repeated crashes or more than 10 minutes down, they stay parked.
+- **No lost messages:** a message between agents survives a crash, and a full board drops only messages that were read. After a crash, an agent can rarely see a message twice.
+- **OpenCode and Grok:** Octopus waits for their background subagents and shows "Background work", instead of restarting or parking the agent.
+- **Safer:** a downloaded agent installs only with a matching checksum, and agents on this Mac's login can no longer act as you in Octopus with its token.
+- **Steadier:** a task or settings file that cannot be read no longer stops the daemon. Stuck helper programs, silent connections and processes left by a crash are cleaned up.
+]]></description>
+            <enclosure url="https://github.com/juhasztibi/octopus/releases/download/v1.0.17/Octopus-1.0.17.zip" sparkle:edSignature="xn+WhecDXVFfkJ/zFIt1JkAnA3RiZ4LALciQz4gUg0MuoMw8hG/6nxCOCDlMAoiGfa7s0c2xrnmGgkfpJw/lBQ==" length="49358725" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.16</title>
             <pubDate>Fri, 01 Jan 2027 16:50:34 +0000</pubDate>
             <sparkle:version>1.0.16</sparkle:version>
